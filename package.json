@@ -1,0 +1,16 @@
+{
+  "name": "agent-workflow-test",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small project for full runs of the agent workflow before a release",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "test": "node --import=tsx --test \"tests/**/*.test.ts\""
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
